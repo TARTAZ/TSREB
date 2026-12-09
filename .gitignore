@@ -1,0 +1,36 @@
+# Segredos e credenciais (nunca versionar)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*.json
+client_secret*.json
+service-account*.json
+token*.json
+*.kdbx
+
+# Dados brutos e originais ficam no Google Drive, não no Git
+data/raw/*
+!data/raw/.gitkeep
+
+# Binários e documentos pesados (guardar no Drive; registrar no manifesto)
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.zip
+*.7z
+*.mp4
+*.mov
+*.psd
+
+# Ambientes e lixo local
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
